@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+h1{
+    text-align: center;
+    color:#6D28D9;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: aliceblue;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    height: 300px;
+    width: 500px;
+    gap: 20px;
+}
+#text{
+    width: 300px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.content{
+    font-size: 25px;
+    color: red;
+    display: flex;
+    gap: 30px;
+}
+button{
+    background-color: rgb(146, 245, 146);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+@media(min-width:319px) and (max-width: 425px){
+    .main{
+    width: 300px;
+    height: 250px;
+}
+#text{
+    width: 240px;
+}
+button{
+    padding: 5px;
+}
+.content{
+    padding-left: 10px;
+    font-size: 20px;
+}
+}
+@media(min-width:425px) and (max-width: 768px){
+    .main{
+    width: 400px;
+    height: 260px;
+}
+#text{
+    width: 270px;
+}
+button{
+    padding: 8px;
+}
+}
+@media(min-width:768px) and (max-width: 1024px){
+    .main{
+    width: 450px;
+    height: 280px;
+}
+#text{
+    width: 290px;
+}
+button{
+    padding: 10px;
+}
+}
+@media(min-width:1024px){
+    .main{
+    width: 500px;
+    height: 300px;
+}
+#text{
+    width: 300px;
+}
+button{
+    padding: 10px;
+}
+}
